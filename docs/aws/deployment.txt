@@ -1,0 +1,9 @@
+database: PostgreSQL 16.13 on RDS db.t4g.micro
+{
+    "launchType": "FARGATE",
+    "cpu": "512",
+    "memory": "1024",
+    "platform": "1.4.0",
+    "lastStatus": "RUNNING",
+    "health": "HEALTHY"
+}

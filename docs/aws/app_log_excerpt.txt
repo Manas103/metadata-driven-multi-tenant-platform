@@ -1,0 +1,5 @@
+2026-12-01T17:17:15 2026-12-01T17:17:15.565Z  INFO 1 --- [metadata-driven-multi-tenant-platform] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://mtp-r12011207.<id>.us-east-1.rds.amazonaws.com:5432/metaplatform (PostgreSQL 16.13)
+2026-12-01T17:17:17 2026-12-01T17:17:17.056Z  INFO 1 --- [metadata-driven-multi-tenant-platform] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - schema"
+2026-12-01T17:17:17 2026-12-01T17:17:17.568Z  INFO 1 --- [metadata-driven-multi-tenant-platform] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 1 migration to schema "public", now at version v1 (execution time 00:00.394s)
+2026-12-01T17:17:43 2026-12-01T17:17:43.861Z  INFO 1 --- [metadata-driven-multi-tenant-platform] [           main] c.m.m.MetaPlatformApplication            : Started MetaPlatformApplication in 53.406 seconds (process running for 57.39)
+2026-12-01T17:18:38 2026-12-01T17:18:38.951Z  INFO 1 --- [metadata-driven-multi-tenant-platform] [           main] c.m.metaplatform.admin.DemoDataLoader    : demo data: seeded in 53394 ms

@@ -1,0 +1,9 @@
+run r12011207, checked after terraform destroy:
+ECS clusters active: 0
+RDS instances: 0
+ECR repositories: 0
+SSM parameters: 0
+log groups: 0
+security groups: 0
+network interfaces: 0
+IAM roles: 0

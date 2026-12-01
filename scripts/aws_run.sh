@@ -67,7 +67,7 @@ IP=$(aws_ ec2 describe-network-interfaces --network-interface-ids "$ENI" \
   --query 'NetworkInterfaces[0].Association.PublicIp' --output text)
 URL="http://$IP:8080"
 for i in $(seq 1 60); do
-  n=$(curl -fsS "$URL/api/admin/tenants" 2>/dev/null | python3 -c 'import json,sys; print(len(json.load(sys.stdin)))' || echo 0)
+  n=$(curl -fsS "$URL/api/admin/tenants" 2>/dev/null | python3 -c 'import json,sys; print(len(json.load(sys.stdin)))' 2>/dev/null || echo 0)
   [ "$n" -ge 8 ] && break
   sleep 5
 done

@@ -25,6 +25,7 @@ identical results; raw outputs in `docs/` and `docs/postgres/`.
 | generated Java vs TypeScript clients, 40 declared types | 2,000 / 2,000 queries identical |
 | bitemporal ledger, fast path vs independent recomputation | 250,000 / 250,000 row verdicts and 5,000 / 5,000 position aggregates identical |
 | production container on PostgreSQL (`docker compose`), over HTTP | 500 cross-tenant probes, 0 foreign rows; query p50 3.4 ms, p99 6.0 ms |
+| AWS: ECS Fargate (0.5 vCPU, 1 GB) + RDS PostgreSQL 16.13, over the public internet | 500 cross-tenant probes, 0 foreign rows; server time p50 7.6 ms, p99 38.3 ms; write path and ledger correction ok; torn down, nothing left |
 
 What running it on real PostgreSQL and through the API found (details in [DESIGN.md](DESIGN.md)):
 
